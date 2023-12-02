@@ -1,4 +1,4 @@
-# Rando specific tips
+## Rando specific tips
 * A new key item was added to the game: Homeward Shroom. You can press A in the key items menu to use it, and it allows you to warp back to the seed's starting location.
 * You can now drop items on the overworld by pressing R + C-Left.
 * The map screen in the start menu contains informations about collected/total item checks.
