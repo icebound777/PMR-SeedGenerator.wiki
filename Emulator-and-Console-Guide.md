@@ -1,4 +1,4 @@
-There are various ways to play a randomized rom of Paper Mario. However, some will cause more issues than others and we'll go over them in this guide.
+There are various ways to play a randomized rom of Paper Mario. However, some will cause more issues than others, so we'll go over some of the common options in this guide.
 
 ## Emulators
 ### Simple64 / M64P
