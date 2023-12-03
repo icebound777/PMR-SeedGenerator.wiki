@@ -9,5 +9,4 @@
   * [Logic Guide](https://github.com/icebound777/PMR-SeedGenerator/wiki/Logic-Guide)
   * [Setting Details](https://github.com/icebound777/PMR-SeedGenerator/wiki/Setting-Details)
 * TODO
-  * Emulator and console guide
   * Jumpless and Hammerless logic guide
