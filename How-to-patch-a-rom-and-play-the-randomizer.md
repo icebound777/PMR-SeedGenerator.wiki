@@ -17,7 +17,7 @@ provided by the user; automatically patching the base mod is not part of the gen
 For this purpose the patch file for turning the vanilla US ROM into the base mod is
 provided within the project's /res folder.
 
-## Running from the command line
+### Running from the command line
 First, install dependencies (or run the project inside of a virtual environment
 like pipenv).
 Then, to generate a game with default settings:
