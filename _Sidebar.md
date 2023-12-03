@@ -2,6 +2,7 @@
 ## Getting Started
 * Setup
   * [Using the website and generator](https://github.com/icebound777/PMR-SeedGenerator/wiki/How-to-patch-a-rom-and-play-the-randomizer)
+  * [Emulator and console guide](https://github.com/icebound777/PMR-SeedGenerator/wiki/Emulator-and-Console-Guide)
 * General tips and logic
   * [General Tips](https://github.com/icebound777/PMR-SeedGenerator/wiki/General-Tips)
   * [Easily Missable Locations](https://github.com/icebound777/PMR-SeedGenerator/wiki/Easily-Missable-Locations)
