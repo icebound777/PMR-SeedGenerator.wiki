@@ -18,5 +18,8 @@ We do not recommend using Project 64 to play the Paper Mario randomizer for vari
 * The latest official release of the emulator has a bug with Paper Mario and Windows 11. The game will crash for various actions, such as jumping on an enemy, which makes the game basically unplayable. If you are on Windows 11 you will need to pick a different emulator.
 * Using the recompiler seems to cause issues with some specific rando changes. A currently known issue is required star spirits not having their holograms appear on Shooting Star Summit, as they should when playing with the option to require specific spirits. You will need to go in the advanced settings and check _Always use interpreter core_ to fix the issue.
 
+### Other
+Other emulators that are Mupen64 based should work decently but are to be used at your own risk.
+
 ## Console
 Playing on a N64 console with a flashcart such as the Everdrive is fully supported. You will need an expansion pack, however. We are not aware of any flashcart that does not work with the randomizer; please contact us if you have an old or niche flashcart and encounter issues so we can update this guide.
