@@ -1,0 +1,8 @@
+## Website
+Using the [website](https://pm64randomizer.com/) is the recommended way to generate a seed and play the randomizer. Before you start, you'll need a Paper Mario (U) rom in .z64 format. If your rom is in a different format, you can use [Hack64](https://hack64.net/tools/swapper.php) to transform it in the proper format.
+
+Once you have your rom ready, you're ready to use the website. On the main page, you'll have a wide range of different settings to use from. We have default presets to make things easier, but it's still preferable to go over the settings to know what you're getting into. Once you have confirmed your settings, click the _Generate Seed_ button at the bottom of the page and wait while your seed is being generated. This could take up to a minute.
+
+After generation is completed, you'll be redirected to your seed's page. You can save the link to access it later if you need to, or share it with others. This page allows you to patch and download your rom, override cosmetic settings and view/download your spoiler log. To play the game, all you need to do here is click the _Rom Select_ button and select the .z64 file on your device. 
+
+The website will analyze the file and confirm it's a proper Paper Mario (U) rom in .z64 format. If it is invalid, an error will be displayed, in which case you should check if you have the right rom in the right format. If it is valid, the _Patch_ button will become enabled. Clicking it will patch your rom and trigger a download of the patched rom in your browser. Find your patched rom on your device and load it up to play! For help on emulator and console support, checkout this page.
