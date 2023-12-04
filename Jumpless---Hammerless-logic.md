@@ -7,7 +7,7 @@ Starting without any gear can make for a unique experience, but one that is not 
 
 ## General Jumpless Tips
 
-* Floating item blocks can be hit by using Kooper's ability over them.
+* Floating item blocks can be hit by using Kooper's ability under them.
 * A lot of ledges and stairs can be climbed with Parakarry's ability. Trampolines can also be jumped on that way.
 * Some pipes can be climbed with Parakarry's ability, but not all of them. Blue pipes in the sewer are just slightly different and make it impossible for Parakarry to climb.
 * There are ton of places you can get stuck in when jumpless. Just use the Homeward Shroom when it happens, logic expects you to do so.
