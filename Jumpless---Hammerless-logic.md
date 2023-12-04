@@ -12,7 +12,7 @@ Starting without any gear can make for a unique experience, but one that is not 
 * Some pipes can be climbed with Parakarry's ability, but not all of them. Blue pipes in the sewer are just slightly different and make it impossible for Parakarry to climb.
 * There are ton of places you can get stuck in when jumpless. Just use the Homeward Shroom when it happens, logic expects you to do so.
 * The randomizer added a way to save even while Mario cannot jump. Simply stand under a save block and press A.
-* There are some ledges you can climb with Parakarry but it's extremely hard to do so, such as climbing the Boo's Mansion stairs. These are NOT IN LOGIC and are considered a trick. As a rule of thumb, if you can't climb a ledge from the best angle within a few tries, or need a video to know how to do it, it is considered a trick.
+* There are some ledges you can climb with Parakarry but it's extremely hard to do so, such as climbing the Boo's Mansion stairs. These are NOT IN LOGIC and are considered a trick. As a rule of thumb, if you can't climb a ledge from the best angle within a few tries, or need a video to know how to do it, it is considered tricks.
 
 ## Toad Town
 * Bombette's ability can be used to wake up the whale in Toad Town's port
