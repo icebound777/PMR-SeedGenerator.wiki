@@ -4,8 +4,8 @@
   * [Using the website and generator](https://github.com/icebound777/PMR-SeedGenerator/wiki/How-to-patch-a-rom-and-play-the-randomizer)
   * [Emulator and console guide](https://github.com/icebound777/PMR-SeedGenerator/wiki/Emulator-and-Console-Guide)
 * General tips and logic
-  * [General Tips](https://github.com/icebound777/PMR-SeedGenerator/wiki/General-Tips)
-  * [Easily Missable Locations](https://github.com/icebound777/PMR-SeedGenerator/wiki/Easily-Missable-Locations)
-  * [Logic Guide](https://github.com/icebound777/PMR-SeedGenerator/wiki/Logic-Guide)
+  * [General tips](https://github.com/icebound777/PMR-SeedGenerator/wiki/General-Tips)
+  * [Easily missable locations](https://github.com/icebound777/PMR-SeedGenerator/wiki/Easily-Missable-Locations)
+  * [Logic guide](https://github.com/icebound777/PMR-SeedGenerator/wiki/Logic-Guide)
   * [Jumpless / Hammerless logic](https://github.com/icebound777/PMR-SeedGenerator/wiki/Jumpless---Hammerless-logic)
-  * [Setting Details](https://github.com/icebound777/PMR-SeedGenerator/wiki/Setting-Details)
+  * [Setting details](https://github.com/icebound777/PMR-SeedGenerator/wiki/Setting-Details)
