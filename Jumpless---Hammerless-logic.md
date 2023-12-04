@@ -1,4 +1,4 @@
-Starting without any gear can make for a unique experience, but one that is very intuitive. This logic guide will go over various situations where you can progress without boots/hammer and the logic expects you to do so.
+Starting without any gear can make for a unique experience, but one that is not very intuitive. This logic guide will go over various situations where you can progress without boots/hammer and the logic expects you to do so.
 
 ## General Hammerless Tips
 
