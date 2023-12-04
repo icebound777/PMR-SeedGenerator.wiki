@@ -7,6 +7,7 @@
   * [General Tips](https://github.com/icebound777/PMR-SeedGenerator/wiki/General-Tips)
   * [Easily Missable Locations](https://github.com/icebound777/PMR-SeedGenerator/wiki/Easily-Missable-Locations)
   * [Logic Guide](https://github.com/icebound777/PMR-SeedGenerator/wiki/Logic-Guide)
+  * [Jumpless / Hammerless logic](https://github.com/icebound777/PMR-SeedGenerator/wiki/Jumpless---Hammerless-logic)
   * [Setting Details](https://github.com/icebound777/PMR-SeedGenerator/wiki/Setting-Details)
 * TODO
   * Jumpless and Hammerless logic guide
