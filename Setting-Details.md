@@ -100,3 +100,4 @@ Color options for more partners will be added in the future.
 * Enabling it will make Mario start without any boots. The first set of boots will be found in a random item location.
 * Until Mario finds boots, he will be unable to jump, both in battles and on the overworld.
 * Some unintuitive actions might be required, like using Parakarry to climb stairs/ledges or using Kooper to gain height and hit floating blocks.
+* As a Quality of Life, Mario can still activate Save Blocks and Heart Blocks by standing below them and pressing A.
