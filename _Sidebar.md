@@ -5,6 +5,7 @@
   * [Emulator and console guide](https://github.com/icebound777/PMR-SeedGenerator/wiki/Emulator-and-Console-Guide)
 * Setting Details
   * [Item Randomization and Cosmetics](https://github.com/icebound777/PMR-SeedGenerator/wiki/Item-Randomization-and-Cosmetics)
+  * [Difficulty Settings](https://github.com/icebound777/PMR-SeedGenerator/wiki/Difficulty-Settings)
 * General tips and logic
   * [General tips](https://github.com/icebound777/PMR-SeedGenerator/wiki/General-Tips)
   * [Easily missable locations](https://github.com/icebound777/PMR-SeedGenerator/wiki/Easily-Missable-Locations)
