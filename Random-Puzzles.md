@@ -6,7 +6,8 @@ The "Random Puzzles" setting allows changing the puzzles around the Mushroom Kin
 
 ## General
 
-If you do not turn on this setting, then all puzzle solutions are left vanilla. All NPC dialogue related to the puzzles remains unchanged as well.
+If you do not turn on this setting, then all puzzle solutions are left vanilla. All NPC dialogue related to the puzzles remains unchanged as well.  
+If you have the "Knows puzzle solutions" trick setting turned on, then turning on Random Puzzles will disables that setting for this seed.
 
 ## Push Blocks
 
