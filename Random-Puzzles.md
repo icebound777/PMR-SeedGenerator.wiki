@@ -54,7 +54,7 @@ Knowing this, brute-forcing the code requires from 6 possible codes at best, to 
 This puzzle requires buying 4 specific items in the Dry Dry Outpost shop in the correct order.  
 As part of his final favor, Koopa Koot tells Mario which items to buy in the shop to acquire the Red Jar.  
 In vanilla, Koopa Koot actually forgot the last item in the code, forcing Mario to just guess the last item. However, to make this puzzle not too obnoxious when randomized, Koopa Koot remembers the full code and tells Mario.  
-The four items in the shop code may include buying the same item multiple times, possibly even multiple times in order. So, a shop code of `Mushroom, then Mushroom, then Mushroom, then Mushroom` is unlikely, but not impossible.  
+The four items in the shop code may include buying the same item up to two times, possibly even two times in order. So, a shop code of `Honey Syrup, then Mushroom, then Mushroom, then Super Shroom` can happen.  
 Additionally, the Pulse Stone code cannot be part of the Red Jar Code. So if the Pulse Stone code is `Mushroom, then Honey Syrup`, then the Red Jar code cannot be, for example, `Coin, then Fire Flower, then Mushroom, then Honey Syrup`.  
 Trying to brute-force this code is not advised.
 
