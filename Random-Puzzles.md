@@ -32,7 +32,7 @@ If you turn on Random Puzzles, then the shop codes will consist of a random asso
 For items to be considered for the shop codes, they have to fulfill the following criteria:
 
 * They can be bought multiple times. This then excludes unique items like badges or keys.
-* Selling the item to a shopkeep would net at most 10 coins. This is so solving the shop codes doesn't require buying extraordinarily expensive items, instead each eligible item costs at most 19 coins in this shop.
+* Selling the item to a shopkeep would net at most 10 coins. This is so solving the shop codes doesn't require buying extraordinarily expensive items, instead each eligible item costs at most 20 coins in this shop.
 
 This limits the shop code items to affordable consumables, and coins. The Flower Fields berry items are excluded for now, for technical reasons.  
 If a shop code requires you to buy an item which occupies more than one shop slot (for example, there may be two Mushrooms for sale), then it does not matter which of these items you buy for the code.  
