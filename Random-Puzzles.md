@@ -1,5 +1,3 @@
-# Random Puzzles
-
 The "Random Puzzles" setting allows changing the puzzles around the Mushroom Kingdom, providing altered solutions.
 
 ## General
