@@ -6,6 +6,8 @@
 * Setting Details
   * [Item Randomization and Cosmetics](https://github.com/icebound777/PMR-SeedGenerator/wiki/Item-Randomization-and-Cosmetics)
   * [Difficulty Settings](https://github.com/icebound777/PMR-SeedGenerator/wiki/Difficulty-Settings)
+  * [Random Puzzles](https://github.com/icebound777/PMR-SeedGenerator/wiki/Random-Puzzles)
+
 * General tips and logic
   * [General tips](https://github.com/icebound777/PMR-SeedGenerator/wiki/General-Tips)
   * [Easily missable locations](https://github.com/icebound777/PMR-SeedGenerator/wiki/Easily-Missable-Locations)
