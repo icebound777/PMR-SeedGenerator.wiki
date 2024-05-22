@@ -13,8 +13,10 @@ Logic assumes you can pass Kent at the very beginning when starting in Toad Town
 ## Chapter 1
 * The Koopa Koot favor asking you to calm down the neighbor Bob-ombs requires having completed Ch.1 to be done.
 * New favors are available every time Mario obtains a new star spirit, except for the last spirit obtained.
+
 ## Chapter 2
 * Any 3 letters can be given to Parakarry in Mt. Rugged. You also don't actually need to have the letters at that moment, just having obtained them at some point is enough.
+* In Mt.Rugged, there is a star piece surrounded by coins near the treasure chest alcove, where you're supposed to use Parakarry to cross a gap. The middle-right coin of that coin ring can easily be reached with Kooper's ability and it's in logic to do so.
 * The item from Moustafa is only in logic if the player has access to a lemon, in order to obtain the shop password.
 * 4 ruin keys are required in logic to complete Dry Dry Ruins, as logic assumes you need access to the puzzle solution room, even though it can easily be skipped and beaten with 3 keys.
 
