@@ -34,4 +34,4 @@ Sadly, like every other mod created with the `Star Rod classic` modding tool, th
 
 ### Nintendo Wii U
 
-Injecting the randomized ROM into a Wii U WAD using a tool like [Phacox's Injector](https://github.com/phacoxcll/PhacoxsInjector/) should work just fine. 
+Injecting the randomized ROM into the Wii U Virtual Console using a tool like [Phacox's Injector](https://github.com/phacoxcll/PhacoxsInjector/) should work just fine. 
