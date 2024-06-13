@@ -5,7 +5,8 @@ There are various ways to play a randomized rom of Paper Mario. However, some wi
 M64P (now named simple64) is a great choice to play the game on a computer. Recent releases don't user GlideN64 however, which may cause a few graphical issues. For best compatibility, get [this version](https://github.com/bkimmett/simple64-archive/releases).
 
 ### Bizhawk
-Bizhawk is also a common option for Linux and Windows. You should grab the latest release from [this page](https://github.com/TASEmulators/BizHawk/releases/). You will need to enable the expansion pack by clicking on N64 > Use Expansion Slot in the top menu.
+Bizhawk is also a common option for Linux and Windows. You should grab the latest release from [this page](https://github.com/TASEmulators/BizHawk/releases/). You will need to enable the expansion pack by clicking on N64 > Use Expansion Slot in the top menu.  
+Note that the N64-button in the top menu only appears while an N64 game is already running!
 
 ### Retroarch (Mupen64Plus-Next core)
 Retroarch, with the Mupen64Plus-Next core, should work out of the box on most platforms where it's available. You can download it for various platforms on  [this page](https://www.retroarch.com/?page=platforms). The Mupen core might not be available on some less common platforms however.
@@ -22,4 +23,15 @@ We do not recommend using Project 64 to play the Paper Mario randomizer for vari
 Other emulators that are Mupen64 based should work decently but are to be used at your own risk.
 
 ## Console
-Playing on a N64 console with a flashcart such as the Everdrive is fully supported. You will need an expansion pack, however. We are not aware of any flashcart that does not work with the randomizer; please contact us if you have an old or niche flashcart and encounter issues so we can update this guide.
+
+### Nintendo 64
+
+Playing on an N64 console with a flashcart such as the Everdrive is fully supported. You will need an expansion pack, however. We are not aware of any flashcart that does not work with the randomizer; please contact us if you have an old or niche flashcart and encounter issues so we can update this guide.
+
+### Nintendo Wii
+
+Sadly, like every other mod created with the `Star Rod classic` modding tool, this will not work on the Wii due to the Wii Virtual Console not offering enough RAM.
+
+### Nintendo Wii U
+
+Injecting the randomized ROM into a Wii U WAD using a tool like [Phacox's Injector](https://github.com/phacoxcll/PhacoxsInjector/) should work just fine. 
