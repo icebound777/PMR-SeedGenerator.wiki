@@ -9,6 +9,7 @@
   * [Random Puzzles](https://github.com/icebound777/PMR-SeedGenerator/wiki/Random-Puzzles)
 
 * General tips and logic
+  * [General Randomizer Changes](https://github.com/icebound777/PMR-SeedGenerator/wiki/General-Randomizer-Changes)
   * [General tips](https://github.com/icebound777/PMR-SeedGenerator/wiki/General-Tips)
   * [Easily missable locations](https://github.com/icebound777/PMR-SeedGenerator/wiki/Easily-Missable-Locations)
   * [Logic guide](https://github.com/icebound777/PMR-SeedGenerator/wiki/Logic-Guide)
