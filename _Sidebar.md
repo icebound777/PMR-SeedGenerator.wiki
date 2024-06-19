@@ -3,13 +3,13 @@
 * Setup
   * [Using the website and generator](https://github.com/icebound777/PMR-SeedGenerator/wiki/How-to-patch-a-rom-and-play-the-randomizer)
   * [Emulator and console guide](https://github.com/icebound777/PMR-SeedGenerator/wiki/Emulator-and-Console-Guide)
+  * [General Randomizer Changes](https://github.com/icebound777/PMR-SeedGenerator/wiki/General-Randomizer-Changes)
 * Setting Details
   * [Item Randomization and Cosmetics](https://github.com/icebound777/PMR-SeedGenerator/wiki/Item-Randomization-and-Cosmetics)
   * [Difficulty Settings](https://github.com/icebound777/PMR-SeedGenerator/wiki/Difficulty-Settings)
   * [Random Puzzles](https://github.com/icebound777/PMR-SeedGenerator/wiki/Random-Puzzles)
 
 * General tips and logic
-  * [General Randomizer Changes](https://github.com/icebound777/PMR-SeedGenerator/wiki/General-Randomizer-Changes)
   * [General tips](https://github.com/icebound777/PMR-SeedGenerator/wiki/General-Tips)
   * [Easily missable locations](https://github.com/icebound777/PMR-SeedGenerator/wiki/Easily-Missable-Locations)
   * [Logic guide](https://github.com/icebound777/PMR-SeedGenerator/wiki/Logic-Guide)
