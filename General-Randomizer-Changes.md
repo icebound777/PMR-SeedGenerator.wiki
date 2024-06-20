@@ -31,6 +31,12 @@ The reward system includes 6 item locations, and the respective item is awarded 
 Mario can check which items are available within this reward system by talking to Merlow.  
 While Merlow's regular star piece trade items can never be items required for progression, his reward system items can.
 
+## Berry key items
+
+The berry items required to access different item locations in Flower Fields are special items in the randomizer.  
+The first instance of each of Red Berry, Yellow Berry, Bubble Berry, and the first two instances of Blue Berry Mario collects are moved into his key item inventory instead of his consumable item inventory.  
+These "key berries" can then be used to progress in Flower Fields, and do not block a slot in the consumable item inventory.
+
 ## Rip Cheato's shady deals
 
 The Toad Town Tunnels dweller Rip Cheato originally offered 10 unique items for 64 coins each, followed by an infinite trade of 64 coins for a single Dried Shroom.  
