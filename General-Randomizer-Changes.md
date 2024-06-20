@@ -103,6 +103,7 @@ The randomizer addresses and fixes a number of bugs present in the original Pape
 * Whacka not dropping an item if hurt by Bombette's overworld ability
 * Visiting Bow's Mansion after unlocking the chapter 3 warp pipe, but before taking said pipe, unlocking the prologue warp pipe
 * Softlock due to getting caught by Tubba's Castle sentinels while Mario is using Lakilester's overworld ability
+* Softlock due to interacting twice with the M. Bush enemy blocking the path to the red yoshi kid
 * Crash due to Double Dipping or Triple Dipping Egg Missiles at Lava Piranha
 * Sushie's Tidal Wave move being able to freeze the game during the Lava Piranha battle, phase 2
 * Softlock due to missing dialogue for the Tulielip NPC in Flower Fields
