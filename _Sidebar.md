@@ -1,10 +1,14 @@
 ![image](https://github.com/icebound777/PMR-SeedGenerator/assets/12000950/68231c73-2702-44cb-a14b-f3a88c5e3af5)
-## Getting Started
+
+# Getting Started
+
 * Setup
   * [Using the website and generator](https://github.com/icebound777/PMR-SeedGenerator/wiki/How-to-patch-a-rom-and-play-the-randomizer)
   * [Emulator and console guide](https://github.com/icebound777/PMR-SeedGenerator/wiki/Emulator-and-Console-Guide)
   * [General Randomizer Changes](https://github.com/icebound777/PMR-SeedGenerator/wiki/General-Randomizer-Changes)
+
 * Setting Details
+  * [Seed Goal Settings](https://github.com/icebound777/PMR-SeedGenerator/wiki/Seed-Goal-Settings)
   * [Item Randomization and Cosmetics](https://github.com/icebound777/PMR-SeedGenerator/wiki/Item-Randomization-and-Cosmetics)
   * [Difficulty Settings](https://github.com/icebound777/PMR-SeedGenerator/wiki/Difficulty-Settings)
   * [Random Puzzles](https://github.com/icebound777/PMR-SeedGenerator/wiki/Random-Puzzles)
