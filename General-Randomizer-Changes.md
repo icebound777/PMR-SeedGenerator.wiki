@@ -19,6 +19,10 @@ Note that during certain story sequences the Homeward Shroom gets disabled tempo
 If the item menu is opened while holding the `R` button, the menu will allow Mario to throw away unwanted items.  
 In the original Paper Mario, clearing out junk items was only possible by selling or storing the item at a shop, or by picking up a different item once the item inventory was full to toss a different item.
 
+## Badge Favorites
+
+Within the badge menu, hitting C-Right while hovering over a badge will mark or unmark that badge as favorite, shown by a little star icon next to the badge. Favorite badges are listed at the top of the badge list when the badge menu is loaded the next time.
+
 ## In-game item trackers
 
 A new tracker sub-menu was added to the pause menu's item tab, which gives an overview over which important items Mario has found already.  
