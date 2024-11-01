@@ -21,12 +21,14 @@ Logic assumes you can pass Kent at the very beginning when starting in Toad Town
 * 4 ruin keys are required in logic to complete Dry Dry Ruins, as logic assumes you need access to the puzzle solution room, even though it can easily be skipped and beaten with 3 keys.
 
 ## Chapter 3
+* Bow isn't required to open the gate to Gusty Gulch. The requirement is actually using the Boo's Portrait to meet Bow at the top of the mansion.
 * With precise spins, it is possible to complete Tubba's Castle without Bow, but the logic always expects you to use her ability to get past sentinels.
 * The spikes in Tubba's Castle can be avoided with Lakilester's ability. You can also skip them with precise speedy spins, but that is not in logic.
 
 ## Chapter 4
 * Trampoline boxes in Toy Box don't require the Super Boots, they can be hammered instead.
 * Fighting Anti Guy is never required, logic requires the lemon candy to be cooked and given to him. Lemon candy can be cooked with the cookbook, a lemon and flour.
+* Logic will always expect you to obtain the Mystery Note before you solve the Green Station box puzzle.
 
 ## Chapter 5
 * Entering the whale in Toad Town does not require the Super Boots, the whale can be hammered 3 times instead. Using Bombette's ability also works.
