@@ -80,7 +80,7 @@ In the randomizer, the number of hits required is reduced to once, 5 times, 10 t
 In the original Paper Mario, Rowf's badge shop in Toad Town would change its inventory after Mario has moved more than two rooms away and then returns.  
 In the randomizer only one room transition is necessary, and alternatively Rowf can just be talked to to change the shop inventory.
 
-## Blue push block sped up
+## Blue push block speed up
 
 Mario can push around the blue push blocks, required for a few puzzles in the game, way faster now.
 
@@ -88,6 +88,10 @@ Mario can push around the blue push blocks, required for a few puzzles in the ga
 
 A few item locations in the original Paper Mario would give a different item the second time they're visited by Mario.  
 In the randomizer, these item locations will give their two items at once on the first visit.
+
+## Easier panel flipping
+
+Flipping hidden panels, which usually hold star pieces, is made easier: Partners standing ontop of the panel while trying to flip it no longer prevent the flipping. Mario standing ontop of the panel, however, still blocks the panel.
 
 ## Fixes to vanilla bugs
 
