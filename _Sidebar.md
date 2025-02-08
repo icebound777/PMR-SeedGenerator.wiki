@@ -17,5 +17,6 @@
   * [General tips](https://github.com/icebound777/PMR-SeedGenerator/wiki/General-Tips)
   * [Easily missable locations](https://github.com/icebound777/PMR-SeedGenerator/wiki/Easily-Missable-Locations)
   * [Logic guide](https://github.com/icebound777/PMR-SeedGenerator/wiki/Logic-Guide)
+  * [Replenishing item locations](https://github.com/icebound777/PMR-SeedGenerator/wiki/Replenishing-item-locations)
   * [Jumpless / Hammerless logic](https://github.com/icebound777/PMR-SeedGenerator/wiki/Jumpless---Hammerless-logic)
   
