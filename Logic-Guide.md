@@ -41,5 +41,6 @@ Logic assumes you can pass Kent at the very beginning when starting in Toad Town
 ## Chapter 7
 * If the _Ch.7 Bridge Visible_ setting is enabled, a ground-pound can be used to hit the sewer blocks that lead to the Shiver City pipe.
 * Bombette's ability can break the ice in Shiver City to gain access to the pond's item.
+* The frozen switch just beyond the snowmen doesn't need Ultra Boots to break; Super Boots suffice.
 * The staircase leading to Crystal Palace has been changed so you can remove the star stone after placing it.
 * It is possible to deliver the letter to the Shiver City mayor even while he's lying "dead" on the floor.
